@@ -6,3 +6,5 @@ Modeling
 1. [Cadence](https://www.cadence.com/)
 1. [Mentor](https://www.mentor.com/)
 1. [Device Modeling Group - U Glasgow](http://web.eng.gla.ac.uk/groups/devmod/)
+1. [KeySight](http://www.keysight.com)
+1. [ProPlus Design Solutions](http://www.proplussolutions.com/)
