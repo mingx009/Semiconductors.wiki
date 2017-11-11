@@ -1,2 +1,2 @@
-[Nanometrics](https://www.nanometrics.com/)
-[Cree](http://www.cree.com/)
+1. [Nanometrics](https://www.nanometrics.com/)
+1. [Cree](http://www.cree.com/)
