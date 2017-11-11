@@ -1,1 +1,1 @@
-Welcome to the Semiconductors wiki!
+[Cree](http://www.cree.com/)
