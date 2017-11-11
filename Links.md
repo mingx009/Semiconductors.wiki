@@ -1,2 +1,2 @@
 # Modeling:
-    [Cree: LED lighting](http://www.cree.com/)
+    [Cree](http://www.cree.com/)
